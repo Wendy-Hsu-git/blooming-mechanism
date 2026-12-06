@@ -5,6 +5,7 @@ A 3D-printed manual blooming flower modeled after a lisianthus — my favorite f
 <p align="center">
 <img width="680" alt="Demo" src="https://github.com/user-attachments/assets/f0c242f7-dbc9-4643-9850-eff7894813e7" />
 </p>
+
 ---
 
 ## Inspiration & Design Concept
