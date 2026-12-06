@@ -2,7 +2,7 @@
 
 A 3D-printed manual blooming flower modeled after a lisianthus — my favorite flower, built for Mechanical Manufacturing (NYCU, Apr 2025).
 
-<div align="center">
+<div align="left">
   <table>
     <tr>
       <td width="380">
@@ -20,8 +20,8 @@ I wanted to build a mechanical flower as a personal gift—something tactile tha
 Most commercial motorized blooming flowers use a worm gear, which is harder to model and parameterize cleanly. To keep the mechanism simple and reliable for manual stem-pulling, I replaced it with a **rack-and-pinion transmission** and added two practical features to the base hub:
 * **Stop blocks** to prevent adjacent petal gears from interfering at full open/close.
 * **Extended guide walls** to keep the central rack from tilting or wobbling when pulled by hand.
-<p align="center">
-<img width="380" alt="features" src="https://github.com/user-attachments/assets/708e3d2e-d5bc-454c-b564-ee02b5995ece" />
+<p align="left">
+<img width="400" alt="features" src="https://github.com/user-attachments/assets/708e3d2e-d5bc-454c-b564-ee02b5995ece" />
 </p>
 
 ## From Sketch to Motion
@@ -34,7 +34,7 @@ Most commercial motorized blooming flowers use a worm gear, which is harder to m
 <br />
 <sub><b>1. Initial Sketch &amp; Gear Sizing</b><br/>5 petals · 10 teeth · M=1 · D=25 mm · 20° pressure angle</sub>
 </td>
-<td align="center" width="10%">
+<td align="center" width="50%">
    
 https://github.com/user-attachments/assets/7d6a56f7-5058-4227-8d6a-a62219583e74
 
