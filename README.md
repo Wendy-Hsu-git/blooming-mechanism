@@ -5,7 +5,7 @@ A 3D-printed manual blooming flower modeled after a lisianthus — my favorite f
 &lt;!-- 1. 結果影片放最前面：審委點進來 3 秒內直接看到機構會動 --&gt;
 &lt;p align=&quot;center&quot;&gt;
   &lt;!-- 直接把壓縮好的結果影片 (&lt;10 MB) 拖進來替換下方這行 --&gt;
-  [Drag &amp; Drop Result Demo Video (.mp4) Here]
+  [[Drag &amp; Drop Result Demo Video (.mp4) Here](https://github.com/user-attachments/assets/daf6dcfb-eae3-4113-8025-733d20617a2c)]
 &lt;/p&gt;
 
 &lt;p align=&quot;center&quot;&gt;
