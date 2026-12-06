@@ -2,16 +2,9 @@
 
 A 3D-printed manual blooming flower modeled after a lisianthus — my favorite flower, built for **Mechanical Manufacturing** (NYCU, Apr 2025).
 
-&lt;!-- 1. 結果影片放最前面：審委點進來 3 秒內直接看到機構會動 --&gt;
-&lt;p align=&quot;center&quot;&gt;
-  &lt;!-- 直接把壓縮好的結果影片 (&lt;10 MB) 拖進來替換下方這行 --&gt;
-  [[Drag &amp; Drop Result Demo Video (.mp4) Here](https://github.com/user-attachments/assets/daf6dcfb-eae3-4113-8025-733d20617a2c)]
-&lt;/p&gt;
-
-&lt;p align=&quot;center&quot;&gt;
-  &lt;em&gt;Manual stem-pull actuation driving 5 petals simultaneously via a rack-and-pinion linkage.&lt;/em&gt;
-&lt;/p&gt;
-
+<p align="center">
+<img width="680" alt="Demo" src="https://github.com/user-attachments/assets/f0c242f7-dbc9-4643-9850-eff7894813e7" />
+</p>
 ---
 
 ## Inspiration & Design Concept
@@ -29,11 +22,15 @@ Most commercial motorized blooming flowers use a worm gear, which is harder to m
 &lt;table&gt;
   &lt;tr&gt;
     &lt;td align=&quot;center&quot; width=&quot;50%&quot;&gt;
-      &lt;img src=&quot;media/sketch.jpg&quot; width=&quot;100%&quot; alt=&quot;Initial hand sketch and gear calculations&quot; /&gt;&lt;br /&gt;
+      &lt;!-- 拖進手繪草圖後，將該 &lt;img&gt; 的 width 改為 &quot;100%&quot; 並刪掉 height --&gt;
+      [把「手繪草圖」拖進這一行]
+      &lt;br /&gt;
       &lt;sub&gt;&lt;b&gt;1. Initial Sketch &amp;amp; Gear Sizing&lt;/b&gt;&lt;br/&gt;5 petals · 10 teeth · M=1 · D=25 mm · 20° pressure angle&lt;/sub&gt;
     &lt;/td&gt;
     &lt;td align=&quot;center&quot; width=&quot;50%&quot;&gt;
-      &lt;img src=&quot;media/solidworks_motion.gif&quot; width=&quot;100%&quot; alt=&quot;SolidWorks motion study GIF&quot; /&gt;&lt;br /&gt;
+      &lt;!-- 拖進 SolidWorks 動作 GIF 後，將該 &lt;img&gt; 的 width 改為 &quot;100%&quot; 並刪掉 height --&gt;
+      [把「SolidWorks 動作 GIF」拖進這一行]
+      &lt;br /&gt;
       &lt;sub&gt;&lt;b&gt;2. SolidWorks Motion Study&lt;/b&gt;&lt;br/&gt;Checking mesh clearance and hub stop-block limits&lt;/sub&gt;
     &lt;/td&gt;
   &lt;/tr&gt;
@@ -42,7 +39,8 @@ Most commercial motorized blooming flowers use a worm gear, which is harder to m
 &lt;details&gt;
   &lt;summary&gt;Click to view 2D Engineering Drawing &amp;amp; Exploded View&lt;/summary&gt;
   &lt;p align=&quot;center&quot;&gt;
-    &lt;img src=&quot;media/exploded_and_2d.jpg&quot; width=&quot;700&quot; alt=&quot;Exploded view and 2D drawing&quot; /&gt;
+    &lt;!-- 拖進 2D 工程圖 / 爆炸圖後，將 width 改為 &quot;700&quot; 並刪掉 height --&gt;
+    [把「2D 工程圖 / 等角爆炸圖」拖進這一行]
   &lt;/p&gt;
 &lt;/details&gt;
 
@@ -66,7 +64,8 @@ Turning CAD into a smooth physical mechanism required fixing two real printing i
 | Core rack hole (3.0 mm stem) | `Ø 3.5 (+0.3/-0) mm` | `Ø 3.2 mm` | Slipped under 5-gear load; bonded with glue (revise to `Ø 3.6 mm`) |
 
 &lt;p align=&quot;center&quot;&gt;
-  &lt;img src=&quot;media/rack_before_after.jpg&quot; width=&quot;680&quot; alt=&quot;Rack print comparison before and after&quot; /&gt;
+  &lt;!-- 拖進列印前後對比圖後，將 width 改為 &quot;680&quot; 並刪掉 height --&gt;
+  [把「齒條列印前後對比圖」拖進這一行]
 &lt;/p&gt;
 
 ---
@@ -82,6 +81,5 @@ This project was my first full loop from hand-calculated gear geometry to tolera
 ```text
 blooming-mechanism/
 ├── README.md
-├── cad/        # SolidWorks parts/assembly (.SLDPRT, .SLDASM, .STEP) & 2D drawing PDF
-└── media/      # Demo video, hand sketch, SolidWorks motion GIF, and print photos
+└── cad/        # SolidWorks parts/assembly (.SLDPRT, .SLDASM, .STEP) & 2D drawing PDF
 ```
