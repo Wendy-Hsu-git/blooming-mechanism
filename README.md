@@ -5,7 +5,7 @@ A 3D-printed manual blooming flower modeled after a lisianthus — my favorite f
 <div align="left">
   <table>
     <tr>
-      <td height="380">
+      <td height="100">
          
 https://github.com/user-attachments/assets/127bed5a-4334-4c56-a4f7-d46f273d56be
 
