@@ -6,7 +6,6 @@ A 3D-printed manual blooming flower modeled after a lisianthus — my favorite f
 <img width="680" alt="Demo" src="https://github.com/user-attachments/assets/127bed5a-4334-4c56-a4f7-d46f273d56be
 " />
 </p>
----
 
 ## Inspiration & Design Concept
 
@@ -18,7 +17,6 @@ Most commercial motorized blooming flowers use a worm gear, which is harder to m
 <p align="center">
 <img width="680" alt="features" src="https://github.com/user-attachments/assets/708e3d2e-d5bc-454c-b564-ee02b5995ece" />
 </p>
----
 
 ## From Sketch to Motion
 
@@ -49,8 +47,6 @@ Most commercial motorized blooming flowers use a worm gear, which is harder to m
 </p>
 </details>
 
----
-
 ## Fabrication Takeaways (PLA, FDM)
 
 Turning CAD into a smooth physical mechanism required fixing two real printing issues:
@@ -67,19 +63,21 @@ Turning CAD into a smooth physical mechanism required fixing two real printing i
 | M3 pivot holes (2.4 mm thread) | `Ø 3.5 mm` | `Ø 2.9 mm` | Free rotation with M3 screw/nut |
 | Holder guide hole (3.0 mm stem) | `Ø 4.0 mm` | `Ø 3.4 mm` | Smooth sliding clearance |
 | Core rack hole (3.0 mm stem) | `Ø 3.5 (+0.3/-0) mm` | `Ø 3.2 mm` | Slipped under 5-gear load; bonded with glue (revise to `Ø 3.6 mm`) |
+<details>
+<summary>close-ups of the assembly fit </summary>
+<p align="center">
+<img width="700" height="390" alt="Assembly fit close-ups" src="https://github.com/user-attachments/assets/598373ca-f6ee-495b-bf38-bd821cf28ffb" />
+</p>
+</details>
 
-&lt;p align=&quot;center&quot;&gt;
-  &lt;!-- 拖進列印前後對比圖後，將 width 改為 &quot;680&quot; 並刪掉 height --&gt;
-  [把「齒條列印前後對比圖」拖進這一行]
-&lt;/p&gt;
-
----
+<p align="center">
+  <img width="680" alt="compare" src="https://github.com/user-attachments/assets/b78b3b5b-3926-4f97-9fa6-9f1ed3cfc3e7" />
+</p>
 
 ## Reflection &amp; Next Steps
 
 This project was my first full loop from hand-calculated gear geometry to toleranced 3D printing and physical debugging. Measuring how a 0.6 mm print shrinkage changes a transition fit into a loose slip taught me far more about DFM than CAD alone. If I revisit this design, I'd revise the rack-stem bore to `Ø 3.6 mm` for a press-free mechanical lock and explore a compact servo drive at the base.
 
----
 
 ## Files
 
