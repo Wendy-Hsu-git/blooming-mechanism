@@ -41,6 +41,8 @@ Most commercial motorized blooming flowers use a worm gear, which is harder to m
 <summary>Click to view 2D Engineering Drawing &amp; Exploded View</summary>
 <p align="center">
 <img width="700" alt="2D Engineering Drawing" src="https://github.com/user-attachments/assets/b0d6ce76-ad32-45b7-aad8-ed1fe6b2aa84" />
+<p align="center">
+<img width="700" alt="Exploded View" src="https://github.com/user-attachments/assets/a9630fde-fc8b-4a5f-95f9-3981b655413e" />
 </p>
 </details>
 
