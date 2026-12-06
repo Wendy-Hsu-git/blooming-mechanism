@@ -1,6 +1,6 @@
 # Blooming Mechanism
 
-A 3D-printed manual blooming flower modeled after a balloon flower (*Platycodon*), built for **Mechanical Manufacturing** (NYCU, Apr 2025).
+A 3D-printed manual blooming flower modeled after a lisianthus — my favorite flower, built for **Mechanical Manufacturing** (NYCU, Apr 2025).
 
 &lt;!-- 1. 結果影片放最前面：審委點進來 3 秒內直接看到機構會動 --&gt;
 &lt;p align=&quot;center&quot;&gt;
@@ -16,7 +16,7 @@ A 3D-printed manual blooming flower modeled after a balloon flower (*Platycodon*
 
 ## Inspiration & Design Concept
 
-I wanted to build a mechanical flower as a personal gift—something tactile that opens like a real *Platycodon* bud (~80° opening angle, 4–5 cm bud diameter) rather than a stiff decorative model.
+I wanted to build a mechanical flower as a personal gift—something tactile that opens like a real lisianthus bud (~80° opening angle, 4–5 cm bud diameter) rather than a stiff decorative model.
 
 Most commercial motorized blooming flowers use a worm gear, which is harder to model and parameterize cleanly. To keep the mechanism simple and reliable for manual stem-pulling, I replaced it with a **rack-and-pinion transmission** and added two practical features to the base hub:
 * **Stop blocks** to prevent adjacent petal gears from interfering at full open/close.
