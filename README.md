@@ -28,7 +28,7 @@ Most commercial motorized blooming flowers use a worm gear, which is harder to m
 <br />
 <sub><b>1. Initial Sketch &amp; Gear Sizing</b><br/>5 petals · 10 teeth · M=1 · D=25 mm · 20° pressure angle</sub>
 </td>
-<td align="center" width="50%">
+<td align="center" width="10%">
    
 https://github.com/user-attachments/assets/7d6a56f7-5058-4227-8d6a-a62219583e74
 
