@@ -1,6 +1,6 @@
 # Blooming Mechanism
 
-A 3D-printed manual blooming flower modeled after a lisianthus — my favorite flower, built for **Mechanical Manufacturing** (NYCU, Apr 2025).
+A 3D-printed manual blooming flower modeled after a lisianthus — my favorite flower, built for **Mechanical Manufacturing** (Apr 2025).
 
 <div align="center">
   <table>
