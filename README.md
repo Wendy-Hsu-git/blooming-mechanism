@@ -5,7 +5,7 @@ A 3D-printed manual blooming flower modeled after a lisianthus — my favorite f
 <div align="left">
   <table>
     <tr>
-      <td width="380">
+      <td height="380">
          
 https://github.com/user-attachments/assets/127bed5a-4334-4c56-a4f7-d46f273d56be
 
@@ -28,13 +28,13 @@ Most commercial motorized blooming flowers use a worm gear, which is harder to m
 
 <table>
 <tr>
-<td align="center" width="50%">
+<td align="center" height="50%">
 <img width="100%" alt="5" src="https://github.com/user-attachments/assets/1b249f71-bf12-4162-ab47-0c7af2e8ef37" />
 
 <br />
 <sub><b>1. Initial Sketch &amp; Gear Sizing</b><br/>5 petals · 10 teeth · M=1 · D=25 mm · 20° pressure angle</sub>
 </td>
-<td align="center" width="50%">
+<td align="center" height="50%">
    
 https://github.com/user-attachments/assets/7d6a56f7-5058-4227-8d6a-a62219583e74
 
