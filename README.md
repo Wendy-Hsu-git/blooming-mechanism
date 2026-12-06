@@ -2,14 +2,14 @@
 
 A 3D-printed manual blooming flower modeled after a lisianthus — my favorite flower, built for Mechanical Manufacturing (NYCU, Apr 2025).
 
+https://github.com/user-attachments/assets/127bed5a-4334-4c56-a4f7-d46f273d56be
 <p align="center">
-<img width="680" alt="Demo" src="https://github.com/user-attachments/assets/127bed5a-4334-4c56-a4f7-d46f273d56be
-" />
+<em>Manual stem-pull actuation driving 5 petals simultaneously via a rack-and-pinion linkage.</em>
 </p>
 
 ## Inspiration & Design Concept
 
-I wanted to build a mechanical flower as a personal gift—something tactile that opens like a real *Platycodon* bud (~80° opening angle, 4–5 cm bud diameter) rather than a stiff decorative model.
+I wanted to build a mechanical flower as a personal gift—something tactile that opens like a real lisianthus bud (~80° opening angle, 4–5 cm bud diameter) rather than a stiff decorative model.
 
 Most commercial motorized blooming flowers use a worm gear, which is harder to model and parameterize cleanly. To keep the mechanism simple and reliable for manual stem-pulling, I replaced it with a **rack-and-pinion transmission** and added two practical features to the base hub:
 * **Stop blocks** to prevent adjacent petal gears from interfering at full open/close.
@@ -52,7 +52,7 @@ Most commercial motorized blooming flowers use a worm gear, which is harder to m
 Turning CAD into a smooth physical mechanism required fixing two real printing issues:
 
 1. **Printer &amp; Cooling (D-Force_300_V3 → Bambu Lab A1):**  
-   Early racks printed on an older delta printer had melted teeth, stringing, and fused support residue between teeth. Increasing tooth thickness/pitch with tree supports helped, and switching to a **Bambu Lab A1** (PLA, 180–220 °C nozzle, 40–60 °C bed) cleanly resolved the tooth geometry.
+   Early racks printed on an older delta printer had melted teeth, stringing, and fused support residue between teeth because of limited machine precision, excessive nozzle dwell/temperature, and insufficient cooling. Increasing tooth thickness/pitch with tree supports helped, and switching to a **Bambu Lab A1** (PLA, 180–220 °C nozzle, 40–60 °C bed) cleanly resolved both the dimensional accuracy and thermal deformation issues.
 2. **Post-Processing &amp; Friction:**  
    Removed sharp overhangs in CAD, cleaned burrs with sandpaper and a rotary tool, and lubricated the gear teeth with sewing machine oil so all 5 petals move smoothly on a single pull.
 
@@ -64,9 +64,9 @@ Turning CAD into a smooth physical mechanism required fixing two real printing i
 | Holder guide hole (3.0 mm stem) | `Ø 4.0 mm` | `Ø 3.4 mm` | Smooth sliding clearance |
 | Core rack hole (3.0 mm stem) | `Ø 3.5 (+0.3/-0) mm` | `Ø 3.2 mm` | Slipped under 5-gear load; bonded with glue (revise to `Ø 3.6 mm`) |
 <details>
-<summary>close-ups of the assembly fit </summary>
+<summary>View close-ups of the assembly fit </summary>
 <p align="center">
-<img width="700" height="390" alt="Assembly fit close-ups" src="https://github.com/user-attachments/assets/598373ca-f6ee-495b-bf38-bd821cf28ffb" />
+<img width="700" alt="Assembly fit close-ups" src="https://github.com/user-attachments/assets/598373ca-f6ee-495b-bf38-bd821cf28ffb" />
 </p>
 </details>
 
