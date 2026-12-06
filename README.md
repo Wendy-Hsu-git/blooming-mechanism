@@ -15,6 +15,7 @@ I wanted to build a mechanical flower as a personal gift—something tactile tha
 Most commercial motorized blooming flowers use a worm gear, which is harder to model and parameterize cleanly. To keep the mechanism simple and reliable for manual stem-pulling, I replaced it with a **rack-and-pinion transmission** and added two practical features to the base hub:
 * **Stop blocks** to prevent adjacent petal gears from interfering at full open/close.
 * **Extended guide walls** to keep the central rack from tilting or wobbling when pulled by hand.
+<img width="700" alt="features" src="https://github.com/user-attachments/assets/708e3d2e-d5bc-454c-b564-ee02b5995ece" />
 
 ---
 
