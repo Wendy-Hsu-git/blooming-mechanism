@@ -29,7 +29,9 @@ Most commercial motorized blooming flowers use a worm gear, which is harder to m
 <sub><b>1. Initial Sketch &amp; Gear Sizing</b><br/>5 petals · 10 teeth · M=1 · D=25 mm · 20° pressure angle</sub>
 </td>
 <td align="center" width="50%">
-<img width="100%" alt="motion" src="https://github.com/user-attachments/assets/7d6a56f7-5058-4227-8d6a-a62219583e74" />
+   
+https://github.com/user-attachments/assets/7d6a56f7-5058-4227-8d6a-a62219583e74
+
 
 <br />
 <sub><b>2. SolidWorks Motion Study</b><br/>Checking mesh clearance and hub stop-block limits</sub>
@@ -61,8 +63,8 @@ Turning CAD into a smooth physical mechanism required fixing two real printing i
 | Feature | Designed | Actual Printed | Fit &amp; Lesson Learned |
 | :--- | :--- | :--- | :--- |
 | M3 pivot holes (2.4 mm thread) | `Ø 3.5 mm` | `Ø 2.9 mm` | Free rotation with M3 screw/nut |
-| Holder guide hole (3.0 mm stem) | `Ø 4.0 mm` | `Ø 3.4 mm` | Smooth sliding clearance |
 | Core rack hole (3.0 mm stem) | `Ø 3.5 (+0.3/-0) mm` | `Ø 3.2 mm` | Slipped under 5-gear load; bonded with glue (revise to `Ø 3.6 mm`) |
+| Holder guide hole (3.0 mm stem) | `Ø 4.0 mm` | `Ø 3.4 mm` | Smooth sliding clearance |
 <details>
 <summary>View close-ups of the assembly fit </summary>
 <p align="center">
